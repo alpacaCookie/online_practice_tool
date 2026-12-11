@@ -1,0 +1,7 @@
+Copyright (c) 2026 alpacaCookie
+
+All rights reserved.
+
+This project and its source code may not be copied, modified, redistributed, or used for commercial purposes without prior written permission from the copyright holder.
+
+Viewing the website does not grant permission to reuse its source code or content.
